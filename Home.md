@@ -1,5 +1,6 @@
-![My RoboCar](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar.jpeg.jpeg)# RoboCar
-My Project to create a robot car with a camera. <b> This is work in progress.</b>
+# My Project to create a robot car with a camera.
+
+![My RoboCar](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar.jpeg.jpeg)
 
 # Basic setup: Raspberry Pi robot car with camera
 ## List of materials:
@@ -13,13 +14,13 @@ My Project to create a robot car with a camera. <b> This is work in progress.</b
 
 ## Software
 In this project we use the following python modules:
-* gpiozero - to control the engines. Find the documentation at [https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot]
+* gpiozero - to control the engines. Find the documentation at [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot)
 * Pynput - for keyboard input/commands. Find the documentation at [https://pynput.readthedocs.io/en/latest/keyboard.html]
 * use PiCamera - to control the camera. Find the documentation at [https://picamera.readthedocs.io/en/release-1.13/]
 * We also use the time.sleep module. 
 
 ### VNC
-Use this [https://www.raspberrypi.org/documentation/remote-access/vnc/] tutorial to install VNC on both your device and the Pi. Make sure you have an account and are logged in on both devices.
+Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices.
 
 For this project we use VNC because it has a low latency. I've also tried VLC, but with VLC latency was about 2-3s which is too much for our purpose.
 
