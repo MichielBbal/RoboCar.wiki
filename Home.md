@@ -18,8 +18,8 @@ You can find the python script under code.
 
 I've made this script using the following python modules:
 * gpiozero - to control the engines. Find the module [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
-* Pynput - for keyboard input/commands. Find the module [here](https://pynput.readthedocs.io/en/latest/keyboard.html).
-* PiCamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
+* pynput - for keyboard input/commands. Find the module [here](https://pynput.readthedocs.io/en/latest/keyboard.html).
+* picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
 
 We also use the widely known time.sleep module. 
 
