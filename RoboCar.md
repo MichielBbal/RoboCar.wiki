@@ -1,4 +1,4 @@
-# My Project to create a robot car with a camera.
+# A raspberry pi robot car with a camera.
 
 ![My RoboCar](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar.jpeg.jpeg)
 
