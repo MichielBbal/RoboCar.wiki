@@ -30,19 +30,10 @@ Steps:
 * Next, connect the camera to the Raspberry.
 * Third connect the battery for the engine and the battery for the Raspberry.
 * Finally connect the rasberry to the L298N motor using the following schedule:
-1. Connect pin x to x
-2. 
-3. 
-4. 
+1. Connect pin 17 to IN1 on L298N 
+2. Connect pin 22 to IN2
+3. Connect pin 23 to IN3
+4. Connect pin 24 to IN4
  
-
 Install the python script on your raspberry. Start VNC from your laptop/tablet and make a connection with the raspberry. Run the script. You can use your keyboard (with keys f, b, l,r) to control the car. Have fun! 
 
-# Advanced:
-
-## Line following
-We use TCRT5000 sensor for line following. 
-
-## OpenCV on RPi with Haar Transformations to detect a STOP-sign
-See my tutorial for OpenCV.
-More to follow.
