@@ -3,11 +3,11 @@ My Project to create a robot car with a camera. <b> This is work in progress.</b
 
 # Basic setup: Raspberry Pi robot car with camera
 ## List of materials:
-* Joy-IT chassis, wheels and electrical motors. You can find an example [https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542 here] (Dutch website)
+* Joy-IT chassis, wheels and electrical motors. You can buy it at [[conrad.nl](https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542) (Dutch website)
 * Raspberry Pi and L298N motor bridge.
 * a PiCamera with camera ribbon. Preferably a PiCamera holder.
 * a powerbank/5V battery to power the raspberry
-* a 9V battery for the engines. Connect the 9V battery to the engine with a a cable like [https://www.conrad.nl/p/beltrona-9v-i-clip-batterijclip-1x-9v-blok-drukknopaansluiting-l-x-b-x-h-26-x-13-x-8-mm-624691?searchTerm=9v%20&searchType=suggest&searchSuggest=product] You can also use more Volt. A lower voltage is not recommended.
+* a 9V battery for the engines. Connect the 9V battery to the engine with a a cable like [this one.](https://www.conrad.nl/p/beltrona-9v-i-clip-batterijclip-1x-9v-blok-drukknopaansluiting-l-x-b-x-h-26-x-13-x-8-mm-624691?searchTerm=9v%20&searchType=suggest&searchSuggest=product) You can also use more Volt. A lower voltage is not recommended.
 * jumper wires 
 * a laptop or tablet with VNC installed to control the car (see below for VNC)
 
@@ -29,6 +29,12 @@ Steps:
 * First connect the engines to the LN298 motor shield. 
 * Next, connect the camera to the Raspberry.
 * Third connect the battery for the engine and the battery for the Raspberry.
+* Finally connect the rasberry to the L298N motor using the following schedule:
+1. Connect pin x to x
+2. 
+3. 
+4. 
+ 
 
 Install the python script on your raspberry. Start VNC from your laptop/tablet and make a connection with the raspberry. Run the script. You can use your keyboard (with keys f, b, l,r) to control the car. Have fun! 
 
