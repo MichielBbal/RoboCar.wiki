@@ -2,7 +2,7 @@
 My Project to create a robot car with a camera. <b> This is work in progress.</b>
 
 # Basic setup: Raspberry Pi robot car with camera
-## Hardware:
+## List of materials:
 * Joy-IT chassis, wheels and electrical motors. You can find an example [https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542 here] (Dutch website)
 * Raspberry Pi and L298N motor bridge.
 * a PiCamera with camera ribbon. Preferably a PiCamera holder.
@@ -12,7 +12,7 @@ My Project to create a robot car with a camera. <b> This is work in progress.</b
 * a laptop or tablet with VNC installed to control the car (see below for VNC)
 
 ## Software
-In this project the following python modules are used:
+In this project we use the following python modules:
 * gpiozero - to control the engines. Find the documentation at [https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot]
 * Pynput - for keyboard input/commands. Find the documentation at [https://pynput.readthedocs.io/en/latest/keyboard.html]
 * use PiCamera - to control the camera. Find the documentation at [https://picamera.readthedocs.io/en/release-1.13/]
@@ -23,8 +23,8 @@ Use this [https://www.raspberrypi.org/documentation/remote-access/vnc/] tutorial
 
 For this project we use VNC because it has a low latency. I've also tried VLC, but with VLC latency was about 2-3s which is too much for our purpose.
 
-## Wiring / set up:
-
+## Wiring and set up:
+![wiring diagram](RoboCar wiring.png)
 Steps:
 * First connect the engines to the LN298 motor shield. 
 * Next, connect the camera to the Raspberry.
