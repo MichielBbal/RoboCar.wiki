@@ -13,9 +13,12 @@
 * a laptop or tablet with VNC installed to control the car (see below for VNC)
 
 ## Software
-In this project we use the following python modules:
-* gpiozero - to control the engines. Find the documentation at [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot)
-* Pynput - for keyboard input/commands. Find the documentation at [https://pynput.readthedocs.io/en/latest/keyboard.html]
+
+You can find the python script under code. 
+
+I've made this script using the following python modules:
+* gpiozero - to control the engines. Find the documentation [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
+* Pynput - for keyboard input/commands. Find the documentation [here](https://pynput.readthedocs.io/en/latest/keyboard.html).
 * use PiCamera - to control the camera. Find the documentation at [https://picamera.readthedocs.io/en/release-1.13/]
 * We also use the time.sleep module. 
 
