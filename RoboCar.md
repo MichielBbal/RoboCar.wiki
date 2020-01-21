@@ -16,12 +16,10 @@
 
 You can find the python script under code. 
 
-I've made this script using the following python modules:
+For your information, I've made this script using the following python modules:
 * gpiozero - to control the engines. Find the module [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
 * pynput - for keyboard input/commands. Find the module [here](https://pynput.readthedocs.io/en/latest/keyboard.html).
 * picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
-
-We also use the widely known time.sleep module. 
 
 ### VNC
 Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices.
