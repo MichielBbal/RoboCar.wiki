@@ -1,4 +1,4 @@
-# RoboCar
+![My RoboCar](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar.jpeg.jpeg)# RoboCar
 My Project to create a robot car with a camera. <b> This is work in progress.</b>
 
 # Basic setup: Raspberry Pi robot car with camera
