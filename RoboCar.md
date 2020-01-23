@@ -41,3 +41,9 @@ Steps:
  
 Install the python script on your raspberry. Start VNC from your laptop/tablet and make a connection with the raspberry. Run the script. You can use your keyboard (with keys f, b, l,r) to control the car. Have fun! 
 
+# Next steps
+- improve script to OOP
+- try alternatives for VNC
+- add line following sensor
+- add object identification with camera
+- add some autonomy to the car
