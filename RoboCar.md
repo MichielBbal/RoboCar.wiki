@@ -3,12 +3,14 @@
 ![My RoboCar](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar.jpeg.jpeg)
 
 # Basic setup: Raspberry Pi robot car with camera
+
+
 ## List of materials:
-* Joy-IT chassis, wheels and electrical motors. You can buy it at [[conrad.nl](https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542) (Dutch website)
-* Raspberry Pi and L298N motor bridge.
+* Joy-IT chassis, wheels and electrical motors. You can buy it at [conrad.nl](https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542) (Dutch website)
+* Raspberry Pi and L298N motor bridge. 
 * a PiCamera with camera ribbon. Preferably a PiCamera holder.
 * a powerbank/5V battery to power the raspberry
-* a 9V battery for the engines. Connect the 9V battery to the engine with a a cable like [this one.](https://www.conrad.nl/p/beltrona-9v-i-clip-batterijclip-1x-9v-blok-drukknopaansluiting-l-x-b-x-h-26-x-13-x-8-mm-624691?searchTerm=9v%20&searchType=suggest&searchSuggest=product) You can also use more Volt. A lower voltage is not recommended.
+* Power the engines with a 9V battery. Connect the 9V battery to the engine with a a cable like [this one.](https://www.conrad.nl/p/beltrona-9v-i-clip-batterijclip-1x-9v-blok-drukknopaansluiting-l-x-b-x-h-26-x-13-x-8-mm-624691?searchTerm=9v%20&searchType=suggest&searchSuggest=product). Attention: 9V is really minimum, better is 2 9V in series or a more powerful battery such as a LiPo battery.
 * jumper wires 
 * a laptop or tablet with VNC installed to control the car (see below for VNC)
 
@@ -22,9 +24,9 @@ For your information, I've made this script using the following python modules:
 * picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
 
 ### VNC
-Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices.
+Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices. It's also important to change the desktop resolution to maximum value. (an instruction can be found [here](https://pimylifeup.com/raspberry-pi-screen-resolution/)
 
-For this project we use VNC because it has a low latency. I've also tried VLC, but with VLC latency was about 2-3s which is too much for our purpose.
+For this project I use VNC because it has a low latency. I've also tried VLC, but with VLC latency was about 2-3 sec which is too much for our purpose.
 
 ## Wiring and set up:
 ![wiring diagram](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar_wiring.png)
