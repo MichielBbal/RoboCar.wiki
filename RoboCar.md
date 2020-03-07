@@ -4,9 +4,8 @@
 
 # Basic setup: Raspberry Pi robot car with camera
 
-
 ## List of materials:
-* Joy-IT chassis, wheels and electrical motors. You can buy it at [conrad.nl](https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542) (Dutch website)
+* Joy-IT chassis, wheels and electrical motors. You can buy it at [conrad.nl](https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542) (Dutch website) 
 * Raspberry Pi and L298N motor bridge. 
 * a PiCamera with camera ribbon. Preferably a PiCamera holder.
 * a powerbank/5V battery to power the raspberry
@@ -14,20 +13,18 @@
 * jumper wires 
 * a laptop or tablet with VNC installed to control the car (see below for VNC)
 
-## Software
-
+## Software (new)
 You can find the python script under code. 
 
 I've made this script using the following python modules:
 * gpiozero - to control the engines. Find the module [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
-* pynput - for keyboard input/commands. Find the module [here](https://pynput.readthedocs.io/en/latest/keyboard.html).
 * picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
-* time.sleep - a commonly used module.
+** The picamera also has a webstreaming recipe. Find it [here](https://picamera.readthedocs.io/en/release-1.13/recipes2.html#web-streaming)
+* time.sleep - a widely used module.
+* Bluedot. See below.
 
-### VNC
-Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices. It's also important to change the desktop resolution to maximum value. (an instruction can be found [here](https://pimylifeup.com/raspberry-pi-screen-resolution/)
-
-For this project I use VNC because it has a low latency. I've also tried VLC, but with VLC latency was about 2-3 sec which is too much for our purpose.
+### BlueDot
+To control the Robot, we use Bluedot. Bluedot is both an Android app and a Python module. Please find an instruction to install bluedot on both android and RPi [here](https://projects.raspberrypi.org/en/projects/remote-control-buggy/2).
 
 ## Wiring and set up:
 ![wiring diagram](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar_wiring.png)
@@ -41,12 +38,30 @@ Steps:
 3. Connect pin 23 to IN3
 4. Connect pin 24 to IN4
 5. Connect ground pin 6 on RPi to ground on L298N
- 
-Install the python script on your raspberry. Start VNC from your laptop/tablet and make a connection with the raspberry. Run the script. You can use your keyboard (with keys f, b, l,r) to control the car. Have fun! 
 
+When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then connect the bluedot app. Have fun!
+ 
 # Next steps
-- more power
-- try alternatives for VNC
 - add line following sensor
 - add object identification with camera
 - add some autonomy to the car
+
+
+
+
+## Software OLD - the 1st version of the software
+
+You can find the python script under code. 
+
+I've made the first version of the script using the following python modules:
+* gpiozero - to control the engines. Find the module [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
+* pynput - for keyboard input/commands. Find the module [here](https://pynput.readthedocs.io/en/latest/keyboard.html).
+* picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
+* time.sleep - a commonly used module.
+
+### VNC
+Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices. It's also important to change the desktop resolution to maximum value. (an instruction can be found [here](https://pimylifeup.com/raspberry-pi-screen-resolution/)
+
+For this project I use VNC because it has a low latency. I've also tried VLC, but with VLC latency was about 2-3 sec which is too much for our purpose.
+Install the python script on your raspberry. Start VNC from your laptop/tablet and make a connection with the raspberry. Run the script. You can use your keyboard (with keys f, b, l,r) to control the car. Have fun! 
+
