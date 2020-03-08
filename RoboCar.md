@@ -16,7 +16,7 @@
 * A computer with a browser (to open the webstream with video)
 
 ## Software (new)
-You can find the python script under code. 
+You can find the python script under code.Use the script 'bluedot_webstreaming.py'.
 
 I've made this script using the following python modules:
 * gpiozero - to control the engines. Find the module [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
