@@ -6,7 +6,8 @@
 
 ## List of materials:
 * Joy-IT chassis, wheels and electrical motors. You can buy it at [conrad.nl](https://www.conrad.nl/p/joy-it-arduino-robot-car-kit-01-robot03-robot-chassis-1573542) (Dutch website) 
-* Raspberry Pi and L298N motor bridge. 
+* Raspberry Pi (3 or 4)
+* an L298N motor bridge 
 * a PiCamera with camera ribbon. Preferably a PiCamera holder.
 * a powerbank/5V battery to power the raspberry
 * Power the engines with a 9V battery. Connect the 9V battery to the engine with a a cable like [this one.](https://www.conrad.nl/p/beltrona-9v-i-clip-batterijclip-1x-9v-blok-drukknopaansluiting-l-x-b-x-h-26-x-13-x-8-mm-624691?searchTerm=9v%20&searchType=suggest&searchSuggest=product). Attention: 9V is really minimum, better is 2 9V in series or a more powerful battery such as a LiPo battery.
@@ -24,7 +25,7 @@ I've made this script using the following python modules:
 * Bluedot. See below.
 
 ### BlueDot
-To control the Robot, we use Bluedot. Bluedot is both an Android app and a Python module. Please find an instruction to install bluedot on both android and RPi [here](https://projects.raspberrypi.org/en/projects/remote-control-buggy/2).
+To control the Robot, we use Bluedot. Bluedot is both an Android app and a Python module. Bluedot uses Bluetooth for communication between the Android device and the RPi. Please find an instruction to install bluedot on both android and RPi [here](https://projects.raspberrypi.org/en/projects/remote-control-buggy/2).
 
 ## Wiring and set up:
 ![wiring diagram](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar_wiring.png)
@@ -42,11 +43,10 @@ Steps:
 When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then connect the bluedot app. Have fun!
  
 # Next steps
-- add line following sensor
-- add object identification with camera
-- add some autonomy to the car
-
-
+- line following sensor
+- object identification with camera
+- some autonomy for the car (way finding)
+- distance detection using sonar
 
 
 ## Software OLD - the 1st version of the software
