@@ -20,8 +20,7 @@ You can find the python script under code. Use the script 'bluedot_webstreaming.
 
 I've made this script using the following python modules:
 * gpiozero - to control the engines. Find the module [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
-* picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
-** The picamera also has a webstreaming recipe. Find it [here](https://picamera.readthedocs.io/en/release-1.13/recipes2.html#web-streaming)
+* picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/) The picamera module also has a webstreaming recipe. Find it [here](https://picamera.readthedocs.io/en/release-1.13/recipes2.html#web-streaming)
 * time.sleep - a widely used module.
 * bluedot. See below.
 
@@ -43,7 +42,7 @@ Steps:
 
 Make sure your RPi, the Android device and the computer (for the webstream) are all connected to the same wifi network. 
 
-When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then press 'connect' in the bluedot app. Next, open the webstream in a browser on the computer by entering https://<raspberry-ip-address>:8000 (for example https://192.168.0.10:8000). Have fun!
+When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then press 'connect' in the bluedot app. Next, open the webstream in a browser on the computer by entering https://raspberry-ip-address:8000 (for example https://192.168.0.10:8000). Have fun!
  
 # Ideas / Backlog
 - line following sensor
