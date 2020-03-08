@@ -26,7 +26,7 @@ I've made this script using the following python modules:
 * bluedot. See below.
 
 ### BlueDot
-To control the Robot, we use Bluedot. Bluedot is both an Android app and a Python module. Bluedot uses Bluetooth for communication between the Android device and the RPi. Please find an instruction to install bluedot on both android and RPi [here](https://projects.raspberrypi.org/en/projects/remote-control-buggy/2) and you can find the 'readthedocs' [here](https://bluedot.readthedocs.io/en/latest/gettingstarted.html).
+To control the Robot, we use Bluedot. Bluedot is both an Android app and a Python module. Bluedot uses Bluetooth for communication between the Android device and the RPi. Please find an instruction to install bluedot on both android and RPi [here](https://projects.raspberrypi.org/en/projects/remote-control-buggy/2). You can find the 'readthedocs' [here](https://bluedot.readthedocs.io/en/latest/gettingstarted.html).
 
 ## Wiring and set up:
 ![wiring diagram](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar_wiring.png)
