@@ -13,7 +13,7 @@
 * Power the engines with a 9V battery. Connect the 9V battery to the engine with a a cable like [this one.](https://www.conrad.nl/p/beltrona-9v-i-clip-batterijclip-1x-9v-blok-drukknopaansluiting-l-x-b-x-h-26-x-13-x-8-mm-624691?searchTerm=9v%20&searchType=suggest&searchSuggest=product). Attention: 9V is really minimum, better is 2 9V in series or a more powerful battery such as a LiPo battery.
 * jumper wires 
 * an Android device with the app 'Bluedot' installed (see below)
-* An device with access to 
+* A computer with a browser (to open the webstream with video)
 
 ## Software (new)
 You can find the python script under code. 
@@ -23,10 +23,10 @@ I've made this script using the following python modules:
 * picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
 ** The picamera also has a webstreaming recipe. Find it [here](https://picamera.readthedocs.io/en/release-1.13/recipes2.html#web-streaming)
 * time.sleep - a widely used module.
-* Bluedot. See below.
+* bluedot. See below.
 
 ### BlueDot
-To control the Robot, we use Bluedot. Bluedot is both an Android app and a Python module. Bluedot uses Bluetooth for communication between the Android device and the RPi. Please find an instruction to install bluedot on both android and RPi [here](https://projects.raspberrypi.org/en/projects/remote-control-buggy/2).
+To control the Robot, we use Bluedot. Bluedot is both an Android app and a Python module. Bluedot uses Bluetooth for communication between the Android device and the RPi. Please find an instruction to install bluedot on both android and RPi [here](https://projects.raspberrypi.org/en/projects/remote-control-buggy/2) and you can find the 'readthedocs' [here](https://bluedot.readthedocs.io/en/latest/gettingstarted.html).
 
 ## Wiring and set up:
 ![wiring diagram](https://github.com/MichielBbal/RoboCar/blob/master/RoboCar_wiring.png)
