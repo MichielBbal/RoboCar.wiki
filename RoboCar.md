@@ -45,12 +45,12 @@ Make sure your RPi, the Android device and the computer (for the webstream) are 
 
 When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then connect the bluedot app. Next, open the webstream in a browser on the computer by entering https://<raspberry-ip-address>:8000 (for example https://192.168.0.10:8000). Have fun!
  
-# Next steps
+# Ideas / Backlog
 - line following sensor
-- object identification with camera
-- some autonomy for the car (way finding)
+- object identification with camera (see [here](https://github.com/EdjeElectronics/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi) for an example)
+- some autonomy for the car (way finding /GPS)
 - distance detection using sonar
-
+- measuring velocity, x,y-coordinates etc
 
 ## Software OLD - the 1st version of the software
 
