@@ -12,7 +12,8 @@
 * a powerbank/5V battery to power the raspberry
 * Power the engines with a 9V battery. Connect the 9V battery to the engine with a a cable like [this one.](https://www.conrad.nl/p/beltrona-9v-i-clip-batterijclip-1x-9v-blok-drukknopaansluiting-l-x-b-x-h-26-x-13-x-8-mm-624691?searchTerm=9v%20&searchType=suggest&searchSuggest=product). Attention: 9V is really minimum, better is 2 9V in series or a more powerful battery such as a LiPo battery.
 * jumper wires 
-* a laptop or tablet with VNC installed to control the car (see below for VNC)
+* an Android device with the app 'Bluedot' installed (see below)
+* An device with access to 
 
 ## Software (new)
 You can find the python script under code. 
@@ -40,7 +41,9 @@ Steps:
 4. Connect pin 24 to IN4
 5. Connect ground pin 6 on RPi to ground on L298N
 
-When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then connect the bluedot app. Have fun!
+Make sure your RPi, the Android device and the computer (for the webstream) are all connected to the same wifi network. 
+
+When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then connect the bluedot app. Next, open the webstream in a browser on the computer by entering https://<raspberry-ip-address>:8000 (for example https://192.168.0.10:8000). Have fun!
  
 # Next steps
 - line following sensor
