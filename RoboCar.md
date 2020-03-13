@@ -51,19 +51,9 @@ When everything is set up, you need to pair the android app with the RPi. First,
 - distance detection using sonar
 - measuring velocity, x,y-coordinates etc
 
-## Software OLD - the 1st version of the software
-
-You can find the python script under code. 
-
-I've made the first version of the script using the following python modules:
-* gpiozero - to control the engines. Find the module [here](https://gpiozero.readthedocs.io/en/stable/api_boards.html#robot).
-* pynput - for keyboard input/commands. Find the module [here](https://pynput.readthedocs.io/en/latest/keyboard.html).
-* picamera - to control the camera. Find the module [here](https://picamera.readthedocs.io/en/release-1.13/)
-* time.sleep - a commonly used module.
+## OLD Software - the 1st version of the software (deprecated)
 
 ### VNC
-Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices. It's also important to change the desktop resolution to maximum value. (an instruction can be found [here](https://pimylifeup.com/raspberry-pi-screen-resolution/)
+An alternative is VNC (Virtual Network Computing). With VNC you can remotely control your Raspberry. Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices. It's important to change the desktop resolution to maximum value. (an instruction can be found [here](https://pimylifeup.com/raspberry-pi-screen-resolution/).
 
-For this project I use VNC because it has a low latency. I've also tried VLC, but with VLC latency was about 2-3 sec which is too much for our purpose.
-Install the python script on your raspberry. Start VNC from your laptop/tablet and make a connection with the raspberry. Run the script. You can use your keyboard (with keys f, b, l,r) to control the car. Have fun! 
 
