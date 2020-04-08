@@ -44,16 +44,27 @@ Make sure your RPi, the Android device and the computer (for the webstream) are 
 
 When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then press 'connect' in the bluedot app. Next, open the webstream in a browser on the computer by entering https://raspberry-ip-address:8000 (for example https://192.168.0.10:8000). Have fun!
  
-# Ideas / Backlog
-- line following sensor
-- object identification with camera (see [here](https://github.com/EdjeElectronics/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi) for an example)
-- some autonomy for the car (way finding /GPS)
-- distance detection using sonar
-- measuring velocity, x,y-coordinates etc
+# Artificial Intelligence 
 
-## OLD Software - the 1st version of the software (deprecated)
+## Stopping the car automatically
+I've written a small script that can be used to stop the car. See the script cv2_robot.py.
+It works by holding a stop sign in front of the car. (You can use a toy stop sign or, for lazy people, show a stop sign on your phone).
 
-### VNC
+This script makes use of OpenCV. You can find it's documentation [here](https://www.opencv.org). OpenCV is a large module with loads of possibilities. On my Github you can find a Jupyter Notebook on OpenCV with some example scripts. 
+
+Installing OpenCV on a Raspberry is not quite simple, but PyImageSearch made a nice instruction, that can be found [here](https://www.pyimagesearch.com/).
+
+Use VNC for connecting to the raspberry pi desktop. 
+
+## Object identification
+
+When you use VNC you can combine it with EdjeElectronics object identification for Raspberry Pi.  (see [here](https://github.com/EdjeElectronics/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi) for an example)
+
+## Use VNC (for combination with AI)
 An alternative is VNC (Virtual Network Computing). With VNC you can remotely control your Raspberry. Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices. It's important to change the desktop resolution to maximum value. (an instruction can be found [here](https://pimylifeup.com/raspberry-pi-screen-resolution/).
 
-
+# Ideas / Backlog
+- line following sensor
+- distance detection using sonar
+- measuring velocity, x,y-coordinates etc
+- voice commands
