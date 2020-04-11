@@ -44,17 +44,16 @@ Make sure your RPi, the Android device and the computer (for the webstream) are 
 
 When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then press 'connect' in the bluedot app. Next, open the webstream in a browser on the computer by entering https://raspberry-ip-address:8000 (for example https://192.168.0.10:8000). Have fun!
  
-# Artificial Intelligence 
+# Advanced: Some Machine Learning applied to 
 
-## Stopping the car automatically
-I've written a small script that can be used to stop the car. See the script cv2_robot.py.
-It works by holding a stop sign in front of the car. (You can use a toy stop sign or, for lazy people, show a stop sign on your phone).
+## The car stops for a stop sign
+I've written a small script that can be used to stop the car. It works by putting a stop sign in front of the car. (You can use a toy stop sign or, for lazy people, show a stop sign on your phone). In order to do this just install the scripts cv2_robot.py and the associated haar_cascade_stop.xml. 
 
-This script makes use of OpenCV. You can find it's documentation [here](https://www.opencv.org). OpenCV is a large module with loads of possibilities. On my Github you can find a Jupyter Notebook on OpenCV with some example scripts. 
+This script makes use of OpenCV. You can find it's documentation [here](https://www.opencv.org). OpenCV is a large module with loads of possibilities and on my Github you can find a Jupyter Notebook on OpenCV with some example scripts. For the haar_cascade module you can find information [here](https://www.docs.opencv.org/2.4/modules/objdetect/doc/cascade_classification.html)
 
-Installing OpenCV on a Raspberry is not quite simple, but PyImageSearch made a nice instruction, that can be found [here](https://www.pyimagesearch.com/).
+Installing OpenCV on a Raspberry can be hard and PyImageSearch made a nice instruction, which can be found [here](https://www.pyimagesearch.com/).
 
-Use VNC for connecting to the raspberry pi desktop. 
+Use VNC for connecting to the raspberry pi desktop. (see below)
 
 ## Object identification
 
