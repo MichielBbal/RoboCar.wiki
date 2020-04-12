@@ -50,7 +50,7 @@ When everything is set up, you need to pair the android app with the RPi. First,
 I've added a distance sensor to this project. The distance is based on sonar and the 'time-of-flight' principle. In order to make it work you need a (cheap) distance sensor such as [this one](https://www.kiwi-electronics.nl/ultrasonic-sensor-hc-sr04?search=distance%20sensor&description=true). 
 
 ## Line follower
-You can make the RoboCar follow a line using optical sensors. The Raspberry Pi Foundation has a very [good] instruction(https://projects.raspberrypi.org/en/projects/rpi-python-line-following).
+You can make the RoboCar follow a line using optical sensors. The Raspberry Pi Foundation has a very good [instruction](https://projects.raspberrypi.org/en/projects/rpi-python-line-following).
 
 # Advanced: Computer Vision
 
