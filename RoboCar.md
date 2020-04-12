@@ -71,7 +71,5 @@ When you use VNC you can combine it with EdjeElectronics object identification f
 An alternative is VNC (Virtual Network Computing). With VNC you can remotely control your Raspberry. Use this [tutorial](https://www.raspberrypi.org/documentation/remote-access/vnc/) to install VNC on both your device and the Raspberry. Make sure you have a VNC account and are logged in on both devices. It's important to change the desktop resolution to maximum value. (an instruction can be found [here](https://pimylifeup.com/raspberry-pi-screen-resolution/).
 
 # Ideas / Backlog
-- line following sensor
-- distance detection using sonar
-- measuring velocity, x,y-coordinates etc
 - voice commands
+- measuring velocity, x,y-coordinates etc
