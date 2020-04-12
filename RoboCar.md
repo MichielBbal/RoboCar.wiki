@@ -43,8 +43,16 @@ Steps:
 Make sure your RPi, the Android device and the computer (for the webstream) are all connected to the same wifi network. 
 
 When everything is set up, you need to pair the android app with the RPi. First, start the script Bluedot_webstreaming.py and then press 'connect' in the bluedot app. Next, open the webstream in a browser on the computer by entering https://raspberry-ip-address:8000 (for example https://192.168.0.10:8000). Have fun!
- 
-# Advanced: Some Machine Learning 
+
+# Extensions 
+
+## Distance sensor
+I've added a distance sensor to this project. The distance is based on sonar and the 'time-of-flight' principle. In order to make it work you need a (cheap) distance sensor such as [this one](https://www.kiwi-electronics.nl/ultrasonic-sensor-hc-sr04?search=distance%20sensor&description=true). 
+
+## Line follower
+You can make the RoboCar follow a line using optical sensors. The Raspberry Pi Foundation has a very [good] instruction(https://projects.raspberrypi.org/en/projects/rpi-python-line-following).
+
+# Advanced: Computer Vision
 
 ## The car stops for a stop sign
 I've written a small script that can be used to stop the car. It works by putting a stop sign in front of the car. (You can use a toy stop sign or, for lazy people, show a stop sign on your phone). In order to do this just install the scripts cv2_robot.py and the associated haar_cascade_stop.xml. 
